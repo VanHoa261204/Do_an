@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/VAN_HOA/Laptop/BE/laptop-store-system/app -type f -name \"*chat*\" -o -name \"*ai*\" -o -name \"*bot*\" 2>/dev/null | head -20)",
+      "Bash(grep -r \"chat\\\\|ai\\\\|bot\\\\|openai\\\\|claude\" /d/VAN_HOA/Laptop/BE/laptop-store-system/app --include=\"*.php\" -i 2>/dev/null | head -20)",
+      "Bash(find /d/VAN_HOA/Laptop/FE -type f \\\\\\( -name \"*chat*\" -o -name \"*bot*\" -o -name \"*assistant*\" \\\\\\) 2>/dev/null | grep -v node_modules)",
+      "Bash(ls -la /d/VAN_HOA/Laptop/BE/laptop-store-system/app/Models/ | grep -E \"\\\\.php$\")",
+      "Bash(find /d/VAN_HOA/Laptop/FE/laptop-store -maxdepth 1 -name \"index.html\" -o -name \"tailwind.config.js\" -o -name \".eslintrc*\" 2>/dev/null | head -10)",
+      "Bash(find /d/VAN_HOA/Laptop/FE/laptop-store/src/api -type f -name \"*.js\" -exec head -50 {} + | head -200)",
+      "Bash(find \"D:/VAN_HOA/Laptop/BE/laptop-store-system/app/Http/Controllers\" -type f -name \"*Attribute*\" -o -name \"*Product*\" 2>/dev/null | head -20)",
+      "Bash(cd \"D:/VAN_HOA/Laptop/BE/laptop-store-system\" && php artisan config:clear)"
+    ]
+  }
+}
